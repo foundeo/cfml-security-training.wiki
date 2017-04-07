@@ -4,7 +4,7 @@ CommandBox is a great tool for many reasons, but one of the best features is tha
 
 ## First you need CommandBox
 
-Head over to [https://www.ortussolutions.com/products/commandbox#download](the CommandBox download page) and select the binary under *With JRE Included* that matches your operating system and bitness (you probably want 64 bit). 
+Head over to [the CommandBox download page](https://www.ortussolutions.com/products/commandbox#download) and select the binary under *With JRE Included* that matches your operating system and bitness (you probably want 64 bit). 
 
 Copy the `box.exe` file (windows) or `box` file (mac) to a folder, for example we will assume if you are on windows that it is here: `c:\Downloads\box.exe` and on Mac `~/Downloads/box` (where `~` is your home directory).
 
@@ -12,7 +12,7 @@ You may want to copy the file to another more permanent location once you see ho
 
 ## Download the source code repository
 
-Download the [https://github.com/foundeo/cfml-security-training/archive/master.zip](zip archive of this repository) and unzip it into the Downloads folder, it should extract to a folder called `cfml-security-training-master`.
+Download the [zip archive of this repository](https://github.com/foundeo/cfml-security-training/archive/master.zip) and unzip it into the Downloads folder, it should extract to a folder called `cfml-security-training-master`.
 
 Open Command Prompt (windows) or Terminal.app (mac) and use the `cd` command to navigate to your Downloads directory.
 
