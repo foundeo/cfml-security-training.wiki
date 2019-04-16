@@ -12,7 +12,13 @@ You may want to copy the file to another more permanent location once you see ho
 
 ## Run CommandBox
 
-On windows you can simply double click box.exe to bring up a new box shell. On Mac/Linux you will need to open `Terminal.app` and then type the path to the box binary, eg:
+### On Windows
+
+On Windows you can simply **double click box.exe** to bring up a new box shell. 
+
+### Mac or Linux
+
+On Mac/Linux you will need to open `Terminal.app` and then type the path to the box binary, eg:
 
 ```
 ~/Downloads/box
