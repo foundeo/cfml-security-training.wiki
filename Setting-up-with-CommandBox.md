@@ -10,29 +10,34 @@ Copy the `box.exe` file (windows) or `box` file (mac) to a folder, for example w
 
 You may want to copy the file to another more permanent location once you see how cool it is!
 
+## Run CommandBox
+
+On windows you can simply double click box.exe to bring up a new box shell. On Mac/Linux you will need to open `Terminal.app` and then type the path to the box binary, eg:
+
+```
+~/Downloads/box
+```
+
+When `box` loads up you should see an ascii art CommandBox logo, with a prompt.
+
 ## Download the source code repository
 
-Download the [zip archive of this repository](https://github.com/foundeo/cfml-security-training/archive/master.zip) and unzip it into the Downloads folder, it should extract to a folder called `cfml-security-training-master`.
+Download the [zip archive of this repository](https://github.com/foundeo/cfml-security-training/archive/master.zip) and unzip it into the Downloads folder, it should extract to a folder called `cfml-security-training-master`. If you are familiar with `git` you can `clone` the repository locally instead of downloading the zip.
 
-Open Command Prompt (windows) or Terminal.app (mac) and use the `cd` command to navigate to your Downloads directory.
+From the `box` shell use the `cd` command to navigate to your Downloads directory.
 
 ```
 cd /Downloads/cfml-security-training-master/wwwroot
 ```
 
-Now use box to start a ColdFusion 2016 server (windows): 
+Now use box to start a ColdFusion 2018 server: 
 
 ```
-c:\downloads\box.exe server start cfengine=adobe@2016
+server start cfengine=adobe@2018
 ```
 
-If you are on a mac:
 
-```
-~/Downloads/box server start cfengine=adobe@2016
-```
-
-The `box` command will download CF 2016 and start it up on a random port, once it is finished it should open the browser to the website.
+The `box` command will download CF 2018 and start it up on a random port, once it is finished it should open the browser to the website.
 
 
 
