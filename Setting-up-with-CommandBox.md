@@ -39,5 +39,10 @@ server start cfengine=adobe@2018
 
 The `box` command will download CF 2018 and start it up on a random port, once it is finished it should open the browser to the website.
 
+## You Will Also Need An Editor
+
+Open up your favorite CFML editor and point it to the code you just downloaded.
+
+If you do not have a CFML editor on your laptop, a good free option is [Visual Studio Code](https://code.visualstudio.com/) with the [CFML Extension](https://marketplace.visualstudio.com/items?itemName=KamasamaK.vscode-cfml) installed.
 
 
