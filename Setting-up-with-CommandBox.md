@@ -36,14 +36,27 @@ From the `box` shell use the `cd` command to navigate to your Downloads director
 cd /Downloads/cfml-security-training-master/wwwroot
 ```
 
-Now use box to start a ColdFusion 2018 server: 
+Now use box to start a ColdFusion 2025 server: 
 
 ```
-server start cfengine=adobe@2018
+server start cfengine=adobe@2025
 ```
 
+The `box` command will download CF 2025 and start it up on a random port, once it is finished it should open the browser to the website.
 
-The `box` command will download CF 2018 and start it up on a random port, once it is finished it should open the browser to the website.
+CommandBox does not install any packages with CF2025, so you will likely see an error about missing packages. In commandbox with the current directory still the wwwroot folder, run:
+
+```
+cfpm install all
+```
+
+The above will download and install all of the optional ColdFusion packages. If you prefer to install them one at a time as needed you can do that instead.
+
+Finally once the necessary packages are installed restart your server in commandbox:
+
+```
+server restart
+```
 
 ## You Will Also Need An Editor
 
