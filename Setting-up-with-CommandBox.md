@@ -58,10 +58,17 @@ Finally once the necessary packages are installed restart your server in command
 server restart
 ```
 
-## You Will Also Need An Editor
+## Code Editor
 
 Open up your favorite CFML editor and point it to the code you just downloaded.
 
 If you do not have a CFML editor on your laptop, a good free option is [Visual Studio Code](https://code.visualstudio.com/) with the [CFML Extension](https://marketplace.visualstudio.com/items?itemName=KamasamaK.vscode-cfml) installed.
+
+## AI
+
+Not required, a small portion of the class we will look at some AI related security issues. If you'd like to be able to test this locally, you can install Ollama: https://ollama.com/download 
+
+And then download the model: `ollama pull llama3.1`  
+
 
 
